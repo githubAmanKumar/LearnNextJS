@@ -9,7 +9,7 @@ export const metadata = {
 
 export default function page() {
   return (
-    <div className="flex flex-col gap-4 items-center justify-center w-full h-screen">
+    <div className="flex flex-col gap-4 items-center justify-center w-full h-[80vh]">
     <Counter />
     </div>
   );

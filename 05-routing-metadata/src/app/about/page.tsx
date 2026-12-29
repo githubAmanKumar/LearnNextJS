@@ -6,7 +6,7 @@ export const metadata: Metadata = {
 
 export default function page() {
   return (
-    <div className="flex gap-4 items-center justify-center w-full h-screen">
+    <div className="flex gap-4 items-center justify-center w-full h-[80vh]">
       About
     </div>
   )

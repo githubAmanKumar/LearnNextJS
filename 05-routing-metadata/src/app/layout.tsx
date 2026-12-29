@@ -25,6 +25,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
     { name: "About", href: "/about" },
     { name: "Products", href: "/products" },
     { name: "Counter", href: "/counter" },
+    { name: "Articles", href: "/articles" },
   ];
   return (
     <html lang="en">
