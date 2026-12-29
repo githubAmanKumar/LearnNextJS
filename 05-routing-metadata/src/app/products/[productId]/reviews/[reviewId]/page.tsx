@@ -10,7 +10,7 @@ export default async function page({
     notFound();
   }
   return (
-    <div>
+    <div className="flex gap-4 items-center justify-center w-full h-screen">
       Review of {productId} is {reviewId}
     </div>
   );

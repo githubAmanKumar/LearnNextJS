@@ -15,5 +15,5 @@ export const generateMetadata = async ({
 
 export default async function page({ params }: Props) {
   const ProductID = (await params).productId;
-  return <div>Product {ProductID}</div>;
+  return <div className="flex gap-4 items-center justify-center w-full h-screen">Product {ProductID}</div>;
 }

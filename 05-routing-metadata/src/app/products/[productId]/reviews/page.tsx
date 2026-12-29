@@ -7,7 +7,7 @@ export default async function page({
 }) {
   const { productId } = await params;
   return (
-    <div>
+    <div className="flex gap-4 items-center justify-center w-full h-screen">
       <h1>Reviews of product: {productId}</h1>
       <h2>Review 1</h2>
       <h2>Review 2</h2>
